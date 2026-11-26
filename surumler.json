@@ -1,7 +1,7 @@
 {
   "bicim": 1,
   "uygulama": "bgdernek-kiosk",
-  "son": "0.7.1",
+  "son": "0.7.2",
   "paketler": [
     {
       "onceki": "0.6.1",
@@ -22,14 +22,24 @@
       "boyut": 31159,
       "tarih": "2026-11-26T16:19:14+02:00",
       "notlar": "Surum notlari guncelleme gunlugune yazilir"
+    },
+    {
+      "onceki": "0.7.1",
+      "sonraki": "0.7.2",
+      "dosya": "paketler/bgdernek-0.7.1-0.7.2.json",
+      "sha256": "816456fce9280993a5c4cd94e073dfea781cb835e7173ec78896c9b50e9992d0",
+      "imza": "nKx6Y/a2X9vklVy4EV2Xgdt6HqwsUlQJl/YvVJEsjD9O7s+edv8I1AZIqdpPhm0YVkFqBPzJZ1rqf+V1/vwrAQ==",
+      "boyut": 21579,
+      "tarih": "2026-11-26T18:08:26+02:00",
+      "notlar": "Kiosk systemd servisi olarak calisabilir; kurulum bicimi guncellemelerde korunur"
     }
   ],
   "tam": {
-    "surum": "0.7.1",
-    "dosya": "paketler/bgdernek-0.7.1-tam.json",
-    "sha256": "73ad5baf8c450f803079c4e2cfe7d2d677fbfe8cc013b3261a8d2535500c0c40",
-    "imza": "7tb4e3L3/m3L53ZvE5SB/cOH5tz/l6b8pOCb42AZOAlu+qnaOnteO3dSde+U2qbhGoQL7M1YhoqNvfKCCEduDg==",
-    "boyut": 870196,
-    "tarih": "2026-11-26T16:19:14+02:00"
+    "surum": "0.7.2",
+    "dosya": "paketler/bgdernek-0.7.2-tam.json",
+    "sha256": "cbe87569a2edb8e1acabec133ba89d24189ebf61027719970c47566961fd3c93",
+    "imza": "pbpdg8hoVu8dzh9tARZkLJCEP1vT0JicTbkSgT3Eq0q3+MrXIbW7zvsFzkPqzv8D7mllu01k2OGer5sAxNzMBA==",
+    "boyut": 871880,
+    "tarih": "2026-11-26T18:08:26+02:00"
   }
 }
