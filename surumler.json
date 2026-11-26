@@ -1,7 +1,7 @@
 {
   "bicim": 1,
   "uygulama": "bgdernek-kiosk",
-  "son": "0.7.0",
+  "son": "0.7.1",
   "paketler": [
     {
       "onceki": "0.6.1",
@@ -12,14 +12,24 @@
       "boyut": 34243,
       "tarih": "2026-11-26T08:40:11+02:00",
       "notlar": "Guncellemeler artik sifreli ve imzali fark paketleriyle gelir"
+    },
+    {
+      "onceki": "0.7.0",
+      "sonraki": "0.7.1",
+      "dosya": "paketler/bgdernek-0.7.0-0.7.1.json",
+      "sha256": "aab4e65e3335b549ba3172989abd8a16e2a7a4c6c6c11b4aebe926f73b03aaf7",
+      "imza": "itdfStAkqdMlkmBdxeEC4IN9RYlz9sfX73LDc58qpr6SxKCAifWRh9f7HztTBqAiL3YLVYxRpQcRC+gN//GZBw==",
+      "boyut": 31159,
+      "tarih": "2026-11-26T16:19:14+02:00",
+      "notlar": "Surum notlari guncelleme gunlugune yazilir"
     }
   ],
   "tam": {
-    "surum": "0.7.0",
-    "dosya": "paketler/bgdernek-0.7.0-tam.json",
-    "sha256": "7ff6a4360cf2247b02cf24463da1498d5feb22ac5a52973091ac9fd7eee9cd51",
-    "imza": "sj88VBbND8YYdTpswwAQWOWdP6w6XI4YcNSL07/3U0IPputBDTtJ6ynehaPz4IQQIxWsvFE6kCeW2ugadR2OCQ==",
-    "boyut": 869656,
-    "tarih": "2026-11-26T08:40:11+02:00"
+    "surum": "0.7.1",
+    "dosya": "paketler/bgdernek-0.7.1-tam.json",
+    "sha256": "73ad5baf8c450f803079c4e2cfe7d2d677fbfe8cc013b3261a8d2535500c0c40",
+    "imza": "7tb4e3L3/m3L53ZvE5SB/cOH5tz/l6b8pOCb42AZOAlu+qnaOnteO3dSde+U2qbhGoQL7M1YhoqNvfKCCEduDg==",
+    "boyut": 870196,
+    "tarih": "2026-11-26T16:19:14+02:00"
   }
 }
