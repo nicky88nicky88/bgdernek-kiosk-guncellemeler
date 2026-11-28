@@ -1,7 +1,7 @@
 {
   "bicim": 1,
   "uygulama": "bgdernek-kiosk",
-  "son": "0.8.3",
+  "son": "0.8.4",
   "paketler": [
     {
       "onceki": "0.6.1",
@@ -72,14 +72,24 @@
       "boyut": 45715,
       "tarih": "2026-11-28T13:36:05+02:00",
       "notlar": "Yonetici sifre paneli ve bekleme geri sayimi artik titremiyor; kioskta fare imleci gizli."
+    },
+    {
+      "onceki": "0.8.3",
+      "sonraki": "0.8.4",
+      "dosya": "paketler/bgdernek-0.8.3-0.8.4.json",
+      "sha256": "e093085243531715c82aee13ec0db741566952128577b5ebfede95081f7c5ed5",
+      "imza": "SfsFIUPE3C4VVXKC9tkXySBEwVZq/Dkn/aSVeOrv5MgnzdGw2DGUGLqiwmLr+Z42GLg4OQ7m/mKM8xIIDmd8Dg==",
+      "boyut": 66951,
+      "tarih": "2026-11-28T14:11:12+02:00",
+      "notlar": "POS ekraninda odeme yapilan uye adi ve kart bekleme sayaci gosterilir."
     }
   ],
   "tam": {
-    "surum": "0.8.3",
-    "dosya": "paketler/bgdernek-0.8.3-tam.json",
-    "sha256": "7d259da6070f2a2e1199aab7d18535a9a65f0fc7f822d0b0c602355b12ecc053",
-    "imza": "nCHCFdHFaAWB14gLTq59KEA1JAtOW/Kx9gmG1qroUzZ13c68xbSvttgXtWWj+m9smmOG+gWfB7wuyuXat9V3AQ==",
-    "boyut": 879248,
-    "tarih": "2026-11-28T13:36:05+02:00"
+    "surum": "0.8.4",
+    "dosya": "paketler/bgdernek-0.8.4-tam.json",
+    "sha256": "5aab5e889f0342761afcd5b63c933642982af9dd791a9fb7770bb40cbcbdaedf",
+    "imza": "nRzpKYAA7j0WLrlADBu/2nWSotLhEzkBc2zIGVP98ENNfDZLrJH8ctJmtsidrM61ikO7kQzcxva7/eoIRExXAQ==",
+    "boyut": 880672,
+    "tarih": "2026-11-28T14:11:12+02:00"
   }
 }
