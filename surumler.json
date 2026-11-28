@@ -1,7 +1,7 @@
 {
   "bicim": 1,
   "uygulama": "bgdernek-kiosk",
-  "son": "0.8.2",
+  "son": "0.8.3",
   "paketler": [
     {
       "onceki": "0.6.1",
@@ -62,14 +62,24 @@
       "boyut": 54791,
       "tarih": "2026-11-28T13:21:33+02:00",
       "notlar": "Dikey ekran siyah bantsız dolar; güncelleyici ağ hatalarını yeniden dener"
+    },
+    {
+      "onceki": "0.8.2",
+      "sonraki": "0.8.3",
+      "dosya": "paketler/bgdernek-0.8.2-0.8.3.json",
+      "sha256": "8dde2eaf12aba33dad5a33888674d277129747faaec287c1688da6861eecefec",
+      "imza": "z9PMKywz+oR1j71SHWZhb7pmjYOBkYscbwG7t4wwZLC8zwuqL5sK4ziGl3KvPlzsemI617ISxYvzSA3VHLYJDw==",
+      "boyut": 45715,
+      "tarih": "2026-11-28T13:36:05+02:00",
+      "notlar": "Yonetici sifre paneli ve bekleme geri sayimi artik titremiyor; kioskta fare imleci gizli."
     }
   ],
   "tam": {
-    "surum": "0.8.2",
-    "dosya": "paketler/bgdernek-0.8.2-tam.json",
-    "sha256": "b61938a6fad083596e85042dc35383718a4cca3c86eb5cc6f3687145a64aea89",
-    "imza": "NjW/q1kFayoC0CRI4ZAbI1n3zwI4as06YmlVsYu587RTAfuAaVoCSJu97KxaucBch2aNuI8CPzWeetSlVfSxAA==",
-    "boyut": 878268,
-    "tarih": "2026-11-28T13:21:33+02:00"
+    "surum": "0.8.3",
+    "dosya": "paketler/bgdernek-0.8.3-tam.json",
+    "sha256": "7d259da6070f2a2e1199aab7d18535a9a65f0fc7f822d0b0c602355b12ecc053",
+    "imza": "nCHCFdHFaAWB14gLTq59KEA1JAtOW/Kx9gmG1qroUzZ13c68xbSvttgXtWWj+m9smmOG+gWfB7wuyuXat9V3AQ==",
+    "boyut": 879248,
+    "tarih": "2026-11-28T13:36:05+02:00"
   }
 }
