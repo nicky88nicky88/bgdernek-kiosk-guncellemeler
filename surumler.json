@@ -1,7 +1,7 @@
 {
   "bicim": 1,
   "uygulama": "bgdernek-kiosk",
-  "son": "0.8.1",
+  "son": "0.8.2",
   "paketler": [
     {
       "onceki": "0.6.1",
@@ -52,14 +52,24 @@
       "boyut": 13691,
       "tarih": "2026-11-28T13:12:47+02:00",
       "notlar": "Güncelleme testi düzeltildi; ekran düzeni yatay 1024x576"
+    },
+    {
+      "onceki": "0.8.1",
+      "sonraki": "0.8.2",
+      "dosya": "paketler/bgdernek-0.8.1-0.8.2.json",
+      "sha256": "d1cef3a3d73dcaffc0d35b8ab94fb5e7debc934efc9a49c9c051a092549a2ba8",
+      "imza": "oMxr9LdM6+SFinzf9TkK7eRjVXBH2VwxT+eqytxoawIN+ynK/JDDNTpQCG5+Codiq8k0hEarcQ6FnU+6MR2OBw==",
+      "boyut": 54791,
+      "tarih": "2026-11-28T13:21:33+02:00",
+      "notlar": "Dikey ekran siyah bantsız dolar; güncelleyici ağ hatalarını yeniden dener"
     }
   ],
   "tam": {
-    "surum": "0.8.1",
-    "dosya": "paketler/bgdernek-0.8.1-tam.json",
-    "sha256": "9995d694bd2bec64bee950c919a04c50f902517362a6fc2ad159715ee20e99c9",
-    "imza": "jdWHlR+GLpnAIH463OjwgGkZaaNR6YctDcAcKwtKcUN2obnOFyuthQRfnC4qILnZasitQNbcd5KE0tK0QzavBw==",
-    "boyut": 876552,
-    "tarih": "2026-11-28T13:12:47+02:00"
+    "surum": "0.8.2",
+    "dosya": "paketler/bgdernek-0.8.2-tam.json",
+    "sha256": "b61938a6fad083596e85042dc35383718a4cca3c86eb5cc6f3687145a64aea89",
+    "imza": "NjW/q1kFayoC0CRI4ZAbI1n3zwI4as06YmlVsYu587RTAfuAaVoCSJu97KxaucBch2aNuI8CPzWeetSlVfSxAA==",
+    "boyut": 878268,
+    "tarih": "2026-11-28T13:21:33+02:00"
   }
 }
