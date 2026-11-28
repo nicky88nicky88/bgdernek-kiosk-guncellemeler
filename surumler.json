@@ -1,7 +1,7 @@
 {
   "bicim": 1,
   "uygulama": "bgdernek-kiosk",
-  "son": "0.7.2",
+  "son": "0.8.0",
   "paketler": [
     {
       "onceki": "0.6.1",
@@ -32,14 +32,24 @@
       "boyut": 21579,
       "tarih": "2026-11-26T18:08:26+02:00",
       "notlar": "Kiosk systemd servisi olarak calisabilir; kurulum bicimi guncellemelerde korunur"
+    },
+    {
+      "onceki": "0.7.2",
+      "sonraki": "0.8.0",
+      "dosya": "paketler/bgdernek-0.7.2-0.8.0.json",
+      "sha256": "159650444cb851eb28199674642dce08c2766d8a0e2c965c8c70ba2e0a3c0201",
+      "imza": "ICiWwE4eeiJeNgA+j3mllTy9iMDDPhIw2gqx5tcq7kSVTT6w7twzrGuDL2LpxlYpvKIjMo2EG3eRflS19XPfDA==",
+      "boyut": 50911,
+      "tarih": "2026-11-28T13:06:50+02:00",
+      "notlar": "Ekran düzeni yatay 1024x576 çözünürlüğe uyarlandı"
     }
   ],
   "tam": {
-    "surum": "0.7.2",
-    "dosya": "paketler/bgdernek-0.7.2-tam.json",
-    "sha256": "cbe87569a2edb8e1acabec133ba89d24189ebf61027719970c47566961fd3c93",
-    "imza": "pbpdg8hoVu8dzh9tARZkLJCEP1vT0JicTbkSgT3Eq0q3+MrXIbW7zvsFzkPqzv8D7mllu01k2OGer5sAxNzMBA==",
-    "boyut": 871880,
-    "tarih": "2026-11-26T18:08:26+02:00"
+    "surum": "0.8.0",
+    "dosya": "paketler/bgdernek-0.8.0-tam.json",
+    "sha256": "114cef07929b53adea2ab879cd85b7f792f5314d1b31c0358c0857f47660f219",
+    "imza": "/F6WF3y/Cyt8mQvKCebgu6aZAbbcw4m6D6H84ijDb6/HFKbJ/yCX0EM8S+sDKTc+xoCpwcBAmgE39za25EDmAg==",
+    "boyut": 876228,
+    "tarih": "2026-11-28T13:06:50+02:00"
   }
 }
