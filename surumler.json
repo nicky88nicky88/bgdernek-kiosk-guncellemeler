@@ -1,7 +1,7 @@
 {
   "bicim": 1,
   "uygulama": "bgdernek-kiosk",
-  "son": "0.8.4",
+  "son": "0.9.0",
   "paketler": [
     {
       "onceki": "0.6.1",
@@ -82,14 +82,24 @@
       "boyut": 66951,
       "tarih": "2026-11-28T14:11:12+02:00",
       "notlar": "POS ekraninda odeme yapilan uye adi ve kart bekleme sayaci gosterilir."
+    },
+    {
+      "onceki": "0.8.4",
+      "sonraki": "0.9.0",
+      "dosya": "paketler/bgdernek-0.8.4-0.9.0.json",
+      "sha256": "90bf628a45c76f05b90f193ecb92a7fa0afa83c8c2204eb80ea74fc34f41ea7c",
+      "imza": "fzf6aYTm/Ge+HLLTr8FkDkFb0pAEepgcl9cIuiLnL2UamG7iadFjkWAdT49SlpCb0caD/AHboHSb6ZrDrTi5BQ==",
+      "boyut": 219335,
+      "tarih": "2026-11-28T17:48:33+02:00",
+      "notlar": "POS adimina gore ekran (sifre, yesil OK), sonuca gore hata akisi, kart bekleme 30 sn, yeni POS kutuphanesi"
     }
   ],
   "tam": {
-    "surum": "0.8.4",
-    "dosya": "paketler/bgdernek-0.8.4-tam.json",
-    "sha256": "5aab5e889f0342761afcd5b63c933642982af9dd791a9fb7770bb40cbcbdaedf",
-    "imza": "nRzpKYAA7j0WLrlADBu/2nWSotLhEzkBc2zIGVP98ENNfDZLrJH8ctJmtsidrM61ikO7kQzcxva7/eoIRExXAQ==",
-    "boyut": 880672,
-    "tarih": "2026-11-28T14:11:12+02:00"
+    "surum": "0.9.0",
+    "dosya": "paketler/bgdernek-0.9.0-tam.json",
+    "sha256": "3096ab1f95779f747be1254e90194bb718bd042d9b70bbc6d70cdcb1e8faabe8",
+    "imza": "hwEWrjd0TasQoSdP36HjYg9V5llaGUwsqL0o6EGGUQAiR5PycpSJbvAKkB8Ju9MZMafFgpMOSYKcRIEuVRUpCA==",
+    "boyut": 930500,
+    "tarih": "2026-11-28T17:48:33+02:00"
   }
 }
