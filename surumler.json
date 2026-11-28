@@ -1,7 +1,7 @@
 {
   "bicim": 1,
   "uygulama": "bgdernek-kiosk",
-  "son": "0.9.0",
+  "son": "0.10.0",
   "paketler": [
     {
       "onceki": "0.6.1",
@@ -92,14 +92,24 @@
       "boyut": 219335,
       "tarih": "2026-11-28T17:48:33+02:00",
       "notlar": "POS adimina gore ekran (sifre, yesil OK), sonuca gore hata akisi, kart bekleme 30 sn, yeni POS kutuphanesi"
+    },
+    {
+      "onceki": "0.9.0",
+      "sonraki": "0.10.0",
+      "dosya": "paketler/bgdernek-0.9.0-0.10.0.json",
+      "sha256": "53bdf2a7de6bd8139b4012cd49888de733f98b59a2daf88bc188024af5752739",
+      "imza": "l0kt627y5FMvNtKZSCTWwU7ZFGejgP+UmHE0ulZl9nat6krMsa4e1/VGhE8dSkioU2b8+Ztr1QiWNfruSa91BQ==",
+      "boyut": 155760,
+      "tarih": "2026-11-28T21:35:59+02:00",
+      "notlar": "Formda telefon (cep / ev, KKTC 0392), e-posta ve not alanları; daha büyük yıl/ay seçici"
     }
   ],
   "tam": {
-    "surum": "0.9.0",
-    "dosya": "paketler/bgdernek-0.9.0-tam.json",
-    "sha256": "3096ab1f95779f747be1254e90194bb718bd042d9b70bbc6d70cdcb1e8faabe8",
-    "imza": "hwEWrjd0TasQoSdP36HjYg9V5llaGUwsqL0o6EGGUQAiR5PycpSJbvAKkB8Ju9MZMafFgpMOSYKcRIEuVRUpCA==",
-    "boyut": 930500,
-    "tarih": "2026-11-28T17:48:33+02:00"
+    "surum": "0.10.0",
+    "dosya": "paketler/bgdernek-0.10.0-tam.json",
+    "sha256": "91f1c43b23c2812fa03569cb52cee407d4e55dc966f25b18e6e715e40ac54741",
+    "imza": "BT1gNkHNveWpX8PnRPMLG8x7qvpoKRj3cGH1gJx/UHlvkxIlagnSND6mPF4TOn6QBbMbe7rbpb+T4XqKqbNCDw==",
+    "boyut": 948861,
+    "tarih": "2026-11-28T21:35:59+02:00"
   }
 }
